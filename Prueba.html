@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision IT | Soluciones de Ciberseguridad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+          theme: {
+            fontFamily: {
+                sans: ['Montserrat', 'sans-serif'],
+            },
+            extend: {
+              colors: {
+                brand: {
+                  orange: '#FF5500', // Naranja vibrante Vision IT
+                  dark: '#0A0F1C',   // Azul oscuro profundo
+                  darker: '#050810',
+                  light: '#E2E8F0',
+                }
+              }
+            }
+          }
+        }
+    </script>
+    <style>
+        /* Estilos adicionales para efectos específicos */
+        .text-gradient {
+            background: linear-gradient(to right, #FF5500, #FF8C00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-header {
+            background: rgba(10, 15, 28, 0.85);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        /* Overlay para oscurecer imágenes y video */
+        .dark-overlay {
+            position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(10,15,28,0.7), rgba(10,15,28,0.9)); z-index: 1;
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-brand-light leading-relaxed overflow-x-hidden">
+
+    <header class="fixed w-full top-0 z-50 glass-header py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+             <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-gradient-to-br from-brand-orange to-orange-600 rounded-lg flex items-center justify-center font-extrabold text-white text-2xl shadow-lg shadow-orange-500/20">V</div>
+                <h1 class="font-bold text-2xl tracking-wider text-white">Vision<span class="text-brand-orange">IT</span></h1>
+            </div>
+            <nav class="hidden md:flex gap-8 font-semibold text-sm uppercase tracking-widest">
+                <a href="#nosotros" class="hover:text-brand-orange transition-colors">Nosotros</a>
+                <a href="#ciberseguridad" class="hover:text-brand-orange transition-colors">Ciberseguridad</a>
+                <a href="#servicios" class="hover:text-brand-orange transition-colors">Servicios</a>
+                <a href="#contacto" class="bg-brand-orange px-6 py-2 rounded text-white hover:bg-orange-600 transition transform hover:scale-105">Contacto</a>
+            </nav>
+             <button class="md:hidden text-2xl"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="relative h-screen flex items-center justify-center overflow-hidden">
+            <video autoplay muted loop playsinline class="absolute z-0 w-auto min-w-full min-h-full max-w-none object-cover opacity-50">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-digital-animation-of-a-blue-network-996-large.mp4" type="video/mp4">
+            </video>
+            <div class="dark-overlay bg-opacity-60"></div> <div class="relative z-10 container mx-auto px-6 text-center">
+                <p class="text-brand-orange font-bold tracking-[0.2em] uppercase mb-4">Protección Empresarial Avanzada</p>
+                <h2 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">Su negocio, <br><span class="text-gradient">blindado</span> ante el futuro.</h2>
+                <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto mb-10 font-light">
+                    Las amenazas no discriminan por tamaño. En Vision IT, aseguramos la continuidad de su operación con estrategias de defensa proactiva.
+                </p>
+                <div class="flex flex-col md:flex-row gap-4 justify-center">
+                    <a href="#contacto" class="px-8 py-4 bg-brand-orange text-white font-bold rounded shadow-lg shadow-orange-500/30 hover:bg-orange-600 transition text-lg">Solicitar Diagnóstico</a>
+                    <a href="#servicios" class="px-8 py-4 border border-white/30 text-white font-bold rounded hover:bg-white/10 transition text-lg">Ver Soluciones</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="nosotros" class="py-24 bg-brand-darker relative overflow-hidden">
+            <i class="fa-solid fa-shield-halved absolute -right-20 top-20 text-[400px] text-white/5 z-0 pointer-events-none"></i>
+            
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <h3 class="text-brand-orange font-bold uppercase tracking-widest mb-4">// Quiénes Somos</h3>
+                        <h2 class="text-4xl font-bold text-white mb-6">Más que proveedores, socios estratégicos en seguridad.</h2>
+                        <p class="text-gray-400 text-lg mb-6">
+                            Vision IT nace de la necesidad de democratizar la ciberseguridad de alto nivel. Entendemos que detrás de cada servidor y cada dato, hay un negocio que no puede detenerse.
+                        </p>
+                        <p class="text-gray-400 text-lg mb-8">
+                            Nuestro equipo de expertos combina inteligencia de amenazas global con una comprensión profunda de los desafíos locales para ofrecer una protección robusta y escalable.
+                        </p>
+                        <ul class="space-y-4">
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check-circle text-brand-orange text-xl"></i> <span>Experiencia certificada en defensa digital.</span></li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check-circle text-brand-orange text-xl"></i> <span>Enfoque proactivo, no solo reactivo.</span></li>
+                        </ul>
+                    </div>
+                    <div class="relative h-[500px] rounded-2xl overflow-hidden shadow-2xl shadow-orange-500/10">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Equipo de expertos en ciberseguridad" class="w-full h-full object-cover hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-transparent opacity-60"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ciberseguridad" class="py-24 bg-brand-dark relative">
+            <div class="container mx-auto px-6">
+                 <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h3 class="text-brand-orange font-bold uppercase tracking-widest mb-4">// El Panorama Actual</h3>
+                    <h2 class="text-4xl font-bold text-white mb-6">¿Qué es realmente la Ciberseguridad hoy?</h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div class="relative h-[500px] rounded-2xl overflow-hidden shadow-2xl order-2 md:order-1">
+                         <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Concepto de seguridad digital" class="w-full h-full object-cover hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-brand-orange/20 mix-blend-multiply"></div>
+                    </div>
+
+                    <div class="order-1 md:order-2">
+                        <h3 class="text-2xl font-bold text-white mb-6">No es solo "instalar un antivirus".</h3>
+                        <p class="text-gray-400 text-lg mb-6">
+                            La ciberseguridad moderna es la práctica integral de proteger sistemas, redes y programas de ataques digitales. Estos ciberataques no buscan solo dañar; buscan:
+                        </p>
+                        <div class="grid gap-6 mt-8">
+                            <div class="bg-brand-darker p-6 rounded-xl border-l-4 border-brand-orange flex items-start gap-4">
+                                <i class="fa-solid fa-money-bill-transfer text-2xl text-brand-orange mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-white text-lg">Extorsionar</h4>
+                                    <p class="text-sm text-gray-500">Secuestrar información crítica a cambio de dinero (Ransomware).</p>
+                                </div>
+                            </div>
+                            <div class="bg-brand-darker p-6 rounded-xl border-l-4 border-brand-orange flex items-start gap-4">
+                                <i class="fa-solid fa-user-secret text-2xl text-brand-orange mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-white text-lg">Robar Identidad</h4>
+                                    <p class="text-sm text-gray-500">Acceder a datos sensibles de clientes o empleados para fraudes.</p>
+                                </div>
+                            </div>
+                            <div class="bg-brand-darker p-6 rounded-xl border-l-4 border-brand-orange flex items-start gap-4">
+                                <i class="fa-solid fa-ban text-2xl text-brand-orange mt-1"></i>
+                                <div>
+                                    <h4 class="font-bold text-white text-lg">Interrumpir Operaciones</h4>
+                                    <p class="text-sm text-gray-500">Paralizar su empresa, causando pérdidas financieras masivas.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-xl font-bold text-white mt-8 border-b-2 border-brand-orange inline-block pb-2">
+                            En Vision IT, transformamos este riesgo en una ventaja competitiva.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="py-24 bg-brand-darker">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h3 class="text-brand-orange font-bold uppercase tracking-widest mb-4">// Lo que Hacemos</h3>
+                    <h2 class="text-4xl font-bold text-white mb-6">Soluciones Integrales de Defensa</h2>
+                    <p class="text-gray-400 text-lg">Protección de 360 grados diseñada para la realidad de su empresa.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="group bg-brand-dark p-8 rounded-2xl border border-white/5 hover:border-brand-orange transition duration-300 relative overflow-hidden hover:-translate-y-2">
+                        <div class="absolute top-0 right-0 -mt-4 -mr-4 w-24 h-24 bg-brand-orange/10 rounded-full blur-2xl group-hover:bg-brand-orange/30 transition"></div>
+                        <i class="fa-solid fa-tower-broadcast text-5xl text-brand-orange mb-6"></i>
+                        <h3 class="text-2xl font-bold text-white mb-4">Monitoreo SOC 24/7</h3>
+                        <p class="text-gray-400 mb-6">Vigilancia continua de su infraestructura. Detectamos y respondemos a incidentes en tiempo real, antes de que causen daño.</p>
+                        <ul class="text-sm text-gray-500 space-y-2 mb-8">
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Detección temprana de intrusos</li>
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Respuesta rápida a incidentes</li>
+                        </ul>
+                    </div>
+
+                    <div class="group bg-brand-dark p-8 rounded-2xl border border-white/5 hover:border-brand-orange transition duration-300 relative overflow-hidden hover:-translate-y-2">
+                         <div class="absolute top-0 right-0 -mt-4 -mr-4 w-24 h-24 bg-brand-orange/10 rounded-full blur-2xl group-hover:bg-brand-orange/30 transition"></div>
+                        <i class="fa-solid fa-user-ninja text-5xl text-brand-orange mb-6"></i>
+                        <h3 class="text-2xl font-bold text-white mb-4">Pentesting Ético (Hacking)</h3>
+                        <p class="text-gray-400 mb-6">Simulamos ataques reales contra sus sistemas para identificar "puertas abiertas" y vulnerabilidades críticas que los criminales podrían usar.</p>
+                         <ul class="text-sm text-gray-500 space-y-2 mb-8">
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Pruebas de intrusión web y red</li>
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Reportes detallados de remediación</li>
+                        </ul>
+                    </div>
+
+                    <div class="group bg-brand-dark p-8 rounded-2xl border border-white/5 hover:border-brand-orange transition duration-300 relative overflow-hidden hover:-translate-y-2">
+                         <div class="absolute top-0 right-0 -mt-4 -mr-4 w-24 h-24 bg-brand-orange/10 rounded-full blur-2xl group-hover:bg-brand-orange/30 transition"></div>
+                        <i class="fa-solid fa-brain text-5xl text-brand-orange mb-6"></i>
+                        <h3 class="text-2xl font-bold text-white mb-4">Capacitación y Conciencia</h3>
+                        <p class="text-gray-400 mb-6">El 90% de los ataques exitosos comienzan con un error humano. Entrenamos a su personal para reconocer y evitar estafas como el Phishing.</p>
+                         <ul class="text-sm text-gray-500 space-y-2 mb-8">
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Simulaciones de Phishing</li>
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Talleres prácticos para empleados</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-2 bg-brand-orange">
+             <div class="flex overflow-hidden">
+                <div class="w-1/4 h-48 relative group">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    <div class="absolute inset-0 bg-brand-dark/50 group-hover:bg-transparent transition"></div>
+                </div>
+                <div class="w-1/4 h-48 relative group">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    <div class="absolute inset-0 bg-brand-dark/50 group-hover:bg-transparent transition"></div>
+                </div>
+                <div class="w-1/4 h-48 relative group">
+                    <img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                    <div class="absolute inset-0 bg-brand-dark/50 group-hover:bg-transparent transition"></div>
+                </div>
+                <div class="w-1/4 h-48 relative group">
+                     <img src="https://images.unsplash.com/photo-1603791440384-56cd371e6a5e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                     <div class="absolute inset-0 bg-brand-dark/50 group-hover:bg-transparent transition"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <footer id="contacto" class="bg-brand-darker pt-24 pb-12 relative overflow-hidden">
+             <i class="fa-solid fa-fingerprint absolute -left-20 bottom-0 text-[300px] text-white/5 z-0 pointer-events-none"></i>
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="grid md:grid-cols-2 gap-16 mb-16">
+                    <div>
+                        <h2 class="text-3xl font-bold text-white mb-6">Hablemos de su seguridad.</h2>
+                        <p class="text-gray-400 text-lg mb-8">No espere a que ocurra un incidente. Contáctenos hoy para una evaluación inicial sin compromiso.</p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-brand-dark rounded-full flex items-center justify-center text-brand-orange text-xl border border-brand-orange/30">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-500">Correo Electrónico</p>
+                                    <p class="text-white font-semibold">contacto@visionit.com.ar</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-brand-dark rounded-full flex items-center justify-center text-brand-orange text-xl border border-brand-orange/30">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-500">WhatsApp Corporativo</p>
+                                    <p class="text-white font-semibold">+54 9 11 1234-5678</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-brand-dark p-8 rounded-2xl border border-white/10 shadow-2xl">
+                        <h3 class="text-xl font-bold text-white mb-6">Solicitar Contacto</h3>
+                        <form class="space-y-4">
+                            <input type="text" placeholder="Nombre de la Empresa" class="w-full bg-brand-darker border border-gray-700 rounded-lg p-4 text-white focus:border-brand-orange outline-none transition">
+                            <input type="email" placeholder="Email Corporativo" class="w-full bg-brand-darker border border-gray-700 rounded-lg p-4 text-white focus:border-brand-orange outline-none transition">
+                            <textarea placeholder="¿En qué podemos ayudarle?" rows="4" class="w-full bg-brand-darker border border-gray-700 rounded-lg p-4 text-white focus:border-brand-orange outline-none transition"></textarea>
+                            <button class="w-full py-4 bg-gradient-to-r from-orange-600 to-orange-500 text-white rounded-lg font-bold shadow-lg shadow-orange-500/20 hover:from-orange-700 hover:to-orange-600 transition transform hover:scale-[1.02]">Enviar Solicitud</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                    <p>© 2024 Vision IT Ciberseguridad. Todos los derechos reservados.</p>
+                    <div class="flex gap-4 mt-4 md:mt-0">
+                        <a href="#" class="hover:text-brand-orange">Privacidad</a>
+                        <a href="#" class="hover:text-brand-orange">Términos</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+</body>
+</html>
